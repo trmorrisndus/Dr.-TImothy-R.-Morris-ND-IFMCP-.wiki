@@ -1,0 +1,3 @@
+Discover expert care for _**[thyroid health in Seattle](https://www.trmorrisnd.com/thyroid)**_ at trmorrisnd.com. Dr. T.R. Morris specializes in functional medicine, offering personalized approaches to optimize thyroid function and improve overall well-being. 
+
+![](https://images.squarespace-cdn.com/content/v1/620eceb29e776e35bfeb2d95/1647474862302-Z3X4WNFHA5WV3O8YHNPH/Hands-on-Thyroid.jpg?format=500w)
